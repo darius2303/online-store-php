@@ -1,0 +1,158 @@
+#slider {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: white;
+}
+
+h1{
+    display: block;
+    position: relative;
+    margin-bottom: 10px;
+    display: block;
+    position: relative;
+    padding-top: 20px;
+    font-size: 28px; 
+    color: #333; 
+    text-align: center; 
+    font-family: 'Dancing Script', cursive; 
+    font-weight: bold; 
+    letter-spacing: 2px; 
+}
+
+.slider-container {
+    width: 90vw;
+    height: 80vh;
+    display: flex;
+    flex-direction: row;
+}
+
+.slider {
+    width: 50%;
+    height: 100%;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.first-slider {
+    margin-right: 10px;
+}
+
+.slides {
+    width: 400%;
+    height: 100%;
+    display: flex;
+}
+
+.slides input {
+    display: none;
+}
+
+.slide {
+    width: 25%;
+    transition: 2s;
+}
+
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.navigation-manual {
+    position: absolute;
+    width: 45vw;
+    margin-top: -40px;
+    display: flex;
+    justify-content: center;
+}
+
+.manual-btn {
+    border: 2px solid cadetblue;
+    padding: 5px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 1s;
+}
+
+.manual-btn:not(:last-child) {
+    margin-right: 40px;
+}
+
+.manual-btn:hover {
+    background: cadetblue;
+}
+
+#radio1:checked ~ .first {
+    margin-left: 0;
+}
+
+#radio2:checked ~ .first {
+    margin-left: -25%;
+}
+
+#radio3:checked ~ .first {
+    margin-left: -50%;
+}
+
+#radio4:checked ~ .first {
+    margin-left: -75%;
+}
+
+#radio2-1:checked ~ .first-2 {
+    margin-left: 0;
+}
+
+#radio2-2:checked ~ .first-2 {
+    margin-left: -25%;
+}
+
+#radio2-3:checked ~ .first-2 {
+    margin-left: -50%;
+}
+
+#radio2-4:checked ~ .first-2 {
+    margin-left: -75%;
+}
+
+.navigation-auto {
+    position: absolute;
+    display: none;
+    width: 1000px;
+    justify-content: center;
+    margin-top: 460px;
+}
+
+.navigation-auto div {
+    border: 2px solid cadetblue;
+    padding: 5px;
+    border-radius: 10px;
+    transition: 1s;
+}
+
+.navigation-auto div:not(:last-child) {
+    margin-right: 40px;
+}
+
+#radio1:checked ~ .navigation-auto .auto-btn1,
+#radio2:checked ~ .navigation-auto .auto-btn2,
+#radio3:checked ~ .navigation-auto .auto-btn3,
+#radio4:checked ~ .navigation-auto .auto-btn4 {
+    background: cadetblue;
+}
+
+@media (max-width: 699px){
+    .second-slider{
+        display: none;
+        width: 0%;
+    }
+    .first-slider{
+        width: 100%;
+    }
+    .navigation-manual{
+        width: 90vw;
+    }
+}

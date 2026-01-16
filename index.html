@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyScent</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/slider.css">
+    <script src="https://kit.fontawesome.com/8fb39fde64.js"></script>
+    <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
+    <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <section id="header">
+        <a href="index.html"><p class="logo">MyScent</p></a>
+        <div>
+            <ul id="navbar">
+                <li><a class="active" href="index.html">Home</a></li>
+                <li class="dropdown" id="shopDropdown">
+                    <a href="shop.html">Shop</a>
+                    <div class="dropdown-content">
+                        <a href="shop.html?category=niche">Niche Fragrances</a>
+                        <a href="shop.html?category=designer">Designer Fragrances</a>
+                        <a href="shop.html?category=candles">Scented Candles</a>
+                    </div>
+                </li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li> 
+                <li><a href="cart.html"><i class="fa-solid fa-cart-shopping"></i></a></li>
+                <li class="dropdown" id="profileDropdown">
+                    <a href="login.html"><i class="fa-regular fa-user"></i></a>
+                    <div class="dropdown-content">
+                        <p></p>
+                        <a href="logout.php" id="logout">Logout</a>
+                    </div>
+                </li>
+                <a href="#" class="close" id="close"><i class="fa-solid fa-x"></i></a>
+            </ul>
+        </div>
+        <div id="mobile">
+            <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i></a>
+            <a href="login.html"><i class="fa-regular fa-user"></i></a>
+            <i id="bar" class="fa-solid fa-bars"></i>
+        </div>
+    </section>
+    
+    <h1>Discover The House Of Parfums De Marly</h1>
+
+    <section id="slider">
+        <div class="slider-container">
+            <div class="slider first-slider">
+                <div class="slides">
+                    <input type="radio" name="radio-btn" id="radio1">
+                    <input type="radio" name="radio-btn" id="radio2">
+                    <input type="radio" name="radio-btn" id="radio3">
+                    <input type="radio" name="radio-btn" id="radio4">
+    
+                    <div class="slide first">
+                        <a href="shop.html?search=Greenley"><img src="img/greenley.avif" alt="Greenley"></a>
+                    </div>
+                    <div class="slide">
+                        <a href="shop.html?search=Carlisle"><img src="img/carlisle.avif" alt="Carlisle"></a>
+                    </div>
+                    <div class="slide">
+                        <a href="shop.html?search=Haltane"><img src="img/haltane.avif" alt="Haltane"></a>
+                    </div>
+                    <div class="slide">
+                        <a href="shop.html?search=Layton"><img src="img/layton.avif" alt="Layton"></a>
+                    </div>
+    
+                    <div class="navigation-auto">
+                        <div class="auto-btn1"></div>
+                        <div class="auto-btn2"></div>
+                        <div class="auto-btn3"></div>
+                        <div class="auto-btn4"></div>
+                    </div>
+                </div>
+    
+                <div class="navigation-manual">
+                    <label for="radio1" class="manual-btn"></label>
+                    <label for="radio2" class="manual-btn"></label>
+                    <label for="radio3" class="manual-btn"></label>
+                    <label for="radio4" class="manual-btn"></label>
+                </div>
+            </div>
+
+            <div class="slider second-slider">
+                <div class="slides">
+                    <input type="radio" name="radio-btn-2" id="radio2-1">
+                    <input type="radio" name="radio-btn-2" id="radio2-2">
+                    <input type="radio" name="radio-btn-2" id="radio2-3">
+                    <input type="radio" name="radio-btn-2" id="radio2-4">
+
+                    <div class="slide first-2">
+                        <a href="shop.html?search=Greenley"><img src="img/greenley-bottle.webp" alt="Greenley"></a>
+                    </div>
+                    <div class="slide">
+                        <a href="shop.html?search=Carlisle"><img src="img/carlisle-bottle.webp" alt="Carlisle"></a>
+                    </div>
+                    <div class="slide">
+                        <a href="shop.html?search=Haltane"><img src="img/haltane-bottle.webp" alt="Haltane"></a>
+                    </div>
+                    <div class="slide">
+                        <a href="shop.html?search=Layton"><img src="img/layton-bottle.webp" alt="Layton"></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="js/slider.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/message.js"></script>
+    <script src="js/cookie.js"></script>
+</body>
+</html>

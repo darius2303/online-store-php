@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - MyScent</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/about.css">
+    <script src="https://kit.fontawesome.com/8fb39fde64.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <section id="header">
+        <a href="index.html"><p class="logo">MyScent</p></a>
+        <div>
+            <ul id="navbar">
+                <li><a href="index.html">Home</a></li>
+                <li class="dropdown" id="shopDropdown">
+                    <a href="shop.html">Shop</a>
+                    <div class="dropdown-content">
+                        <a href="shop.html?category=niche">Niche Fragrances</a>
+                        <a href="shop.html?category=designer">Designer Fragrances</a>
+                        <a href="shop.html?category=candles">Scented Candles</a>
+                    </div>
+                </li>
+                <li><a class="active" href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li> 
+                <li><a href="cart.html"><i class="fa-solid fa-cart-shopping"></i></a></li>
+                <li class="dropdown" id="profileDropdown">
+                    <a href="login.html"><i class="fa-regular fa-user"></i></a>
+                    <div class="dropdown-content">
+                        <p></p>
+                        <a href="logout.php" id="logout">Logout</a>
+                    </div>
+                </li>
+                <a href="#" class="close" id="close"><i class="fa-solid fa-x"></i></a>
+            </ul>
+        </div>
+        <div id="mobile">
+            <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i></a>
+            <a href="login.html"><i class="fa-regular fa-user"></i></a>
+            <i id="bar" class="fa-solid fa-bars"></i>
+        </div>
+    </section>
+    
+    <section id="about">
+        <div class="container">
+            <img src="img/display.jpg" alt="Display">
+            <h1>About MyScent</h1>
+            <p>Welcome to MyScent, your destination for premium fragrances and scented candles. At MyScent, we strive to provide the finest selection of niche and designer fragrances, curated to cater to your unique tastes.
+            With a passion for luxury scents, our team scours the globe to bring you the most exquisite perfumes and candles from renowned brands and emerging artisans alike.
+            Whether you're searching for a signature scent or the perfect gift, MyScent offers an unparalleled shopping experience with exceptional customer service.
+            Experience the essence of luxury with MyScent. Discover your next favorite fragrance today!</p>
+        </div>
+    </section>
+
+    <script src="js/script.js"></script>
+    <script src="js/cookie.js"></script>
+</body>
+</html>

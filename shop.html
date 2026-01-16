@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop - MyScent</title>
+    <link rel="stylesheet" href="css/shop.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://kit.fontawesome.com/8fb39fde64.js"></script>
+</head>
+<body>
+    <section id="header">
+        <a href="index.html"><p class="logo">MyScent</p></a>
+        <div>
+            <ul id="navbar">
+                <li><a href="index.html">Home</a></li>
+                <li class="dropdown" id="shopDropdown">
+                    <a class="active" href="shop.html">Shop</a>
+                    <div class="dropdown-content">
+                        <a href="shop.html?category=niche">Niche Fragrances</a>
+                        <a href="shop.html?category=designer">Designer Fragrances</a>
+                        <a href="shop.html?category=candles">Scented Candles</a>
+                    </div>
+                </li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li> 
+                <li><a href="cart.html"><i class="fa-solid fa-cart-shopping"></i></a></li>
+                <li class="dropdown" id="profileDropdown">
+                    <a href="login.html"><i class="fa-regular fa-user"></i></a>
+                    <div class="dropdown-content">
+                        <p></p>
+                        <a href="logout.php" id="logout">Logout</a>
+                    </div>
+                </li>
+                <a href="#" class="close" id="close"><i class="fa-solid fa-x"></i></a>
+            </ul>
+        </div>
+        <div id="mobile">
+            <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i></a>
+            <a href="login.html"><i class="fa-regular fa-user"></i></a>
+            <i id="bar" class="fa-solid fa-bars"></i>
+        </div>
+    </section>
+
+    <section id="shop-banner">
+        <h1>Welcome to Our Shop</h1>
+        <p>Explore our wide range of scents</p>
+    </section>
+
+    <section id="search-filter">
+        <div class="search-container">
+            <input type="text" id="search-input" placeholder="Search...">
+            <i class="fa-solid fa-magnifying-glass search-icon"></i>
+        </div>
+        <div class="filter-container">
+            <label for="category-filter">Filter by Category:</label>
+            <select id="category-filter">
+                <option value="all">All</option>
+                <option value="niche">Niche</option>
+                <option value="designer">Designer</option>
+                <option value="candles">Candles</option>
+            </select>
+        </div>
+    </section>
+
+    <section id="products">
+        <div id="perfumes">
+            <div class="product-list">
+                <div class="product-item" id="black-phantom" data-category="niche">
+                        <img src="img/black-phantom.webp" alt="Perfume 1">
+                        <h3>Black Phantom</h3>
+                        <h5>By Kilian</h5>
+                        <p>1200 Ron</p>
+                        <button>Add to Cart</button>
+                </div>
+
+                <div class="product-item" id="smoking-hot" data-category="niche">
+                    <img src="img/smoking-hot.webp" alt="Perfume 2">
+                    <h3>Smoking Hot</h3>
+                    <h5>By Kilian</h5>
+                    <p>1200 Ron</p>
+                    <button>Add to Cart</button>
+                </div>
+
+                <div class="product-item" id="love" data-category="niche">
+                    <img src="img/love.webp" alt="Perfume 3">
+                    <h3>Love, don't be shy</h3>
+                    <h5>By Kilian</h5>
+                    <p>1200 Ron</p>
+                    <button>Add to Cart</button>
+                </div>
+
+                <div class="product-item" id="good-girl" data-category="niche">
+                    <img src="img/good-girl.avif" alt="Perfume 4">
+                    <h3>Good Girl Gone Bad</h3>
+                    <h5>By Kilian</h5>
+                    <p>1200 Ron</p>
+                    <button>Add to Cart</button>
+                </div>
+
+                <div class="product-item" id="angel-share" data-category="niche">
+                    <img src="img/angel-share.webp" alt="Perfume 5">
+                    <h3>Angels's Share</h3>
+                    <h5>By Kilian</h5>
+                    <p>1050 Ron</p>
+                    <button>Add to Cart</button>
+                </div>
+
+                <div class="product-item" id="apple-brandy" data-category="niche">
+                    <img src="img/apple-brandy.webp" alt="Perfume 6">
+                    <h3>Apple Brandy</h3>
+                    <h5>By Kilian</h5>
+                    <p>1050 Ron</p>
+                    <button>Add to Cart</button>
+                </div>
+
+                <div class="product-item" id="layton" data-category="niche">
+                    <img src="img/layton.jpg" alt="Perfume 7">
+                    <h3>Layton</h3>
+                    <h5>Parfums De Marly</h5>
+                    <p>1325 Ron</p>
+                    <button>Add to Cart</button>
+                </div>
+
+                <div class="product-item" id="layton-exclusif" data-category="niche">
+                    <img src="img/layton-exclusif.avif" alt="Perfume 8">
+                    <h3>Layton Exclusif</h3>
+                    <h5>Parfums De Marly</h5>
+                    <p>1500 Ron</p>
+                    <button>Add to Cart</button>
+                </div>
+
+                <div class="product-item" id="carlisle" data-category="niche">
+                    <img src="img/carlisle.avif" alt="Perfume 9">
+                    <h3>Carlisle</h3>
+                    <h5>Parfums De Marly</h5>
+                    <p>1525 Ron</p>
+                    <button>Add to Cart</button>
+                </div>
+
+                <div class="product-item" id="haltane" data-category="niche">
+                    <img src="img/haltane.avif" alt="Perfume 10">
+                    <h3>Haltane</h3>
+                    <h5>Parfums De Marly</h5>
+                    <p>1525 Ron</p>
+                    <button>Add to Cart</button>
+                </div>
+
+                <div class="product-item" id="sedley" data-category="niche">
+                    <img src="img/sedley.avif" alt="Perfume 11">
+                    <h3>Sedley</h3>
+                    <h5>Parfums De Marly</h5>
+                    <p>1080 Ron</p>
+                    <button>Add to Cart</button>
+                </div>
+
+                <div class="product-item" id="greenley" data-category="niche">
+                    <img src="img/greenley.avif" alt="Perfume 12">
+                    <h3>Greenley</h3>
+                    <h5>Parfums De Marly</h5>
+                    <p>1080 Ron</p>
+                    <button>Add to Cart</button>
+                </div>
+
+                <div class="product-item" id="amore-caffe" data-category="niche">
+                    <img src="img/amore.avif" alt="Perfume 13">
+                    <h3>Amore Caffe</h3>
+                    <h5>Mancera</h5>
+                    <p>725 Ron</p>
+                    <button>Add to Cart</button>
+                </div>
+
+                <div class="product-item" id="tonka-cola" data-category="niche">
+                    <img src="img/cola.avif" alt="Perfume 14">
+                    <h3>Tonka Cola</h3>
+                    <h5>Mancera</h5>
+                    <p>725 Ron</p>
+                    <button>Add to Cart</button>
+                </div>
+
+                <div class="product-item" id="fab-yuzu" data-category="niche">
+                    <img src="img/yuzu.avif" alt="Perfume 15">
+                    <h3>Fabulous Yuzu</h3>
+                    <h5>Mancera</h5>
+                    <p>725 Ron</p>
+                    <button>Add to Cart</button>
+                </div>
+
+                <div class="product-item" id="fig-extasy" data-category="niche">
+                    <img src="img/fig.avif" alt="Perfume 16">
+                    <h3>Fig Extasy</h3>
+                    <h5>Mancera</h5>
+                    <p>725 Ron</p>
+                    <button>Add to Cart</button>
+                </div>
+
+                <div class="product-item" id="homme-2020" data-category="designer">
+                    <img src="img/homme2020.jpg" alt="Perfume 17">
+                    <h3>Homme 2020</h3>
+                    <h5>Dior</h5>
+                    <p>500 Ron</p>
+                    <button>Add to Cart</button>
+                </div>
+
+                <div class="product-item" id="homme-intense" data-category="designer">
+                    <img src="img/homme-intense.jpg" alt="Perfume 18">
+                    <h3>Homme Intense</h3>
+                    <h5>Dior</h5>
+                    <p>600 Ron</p>
+                    <button>Add to Cart</button>
+                </div>
+
+                <div class="product-item" id="homme-cologne" data-category="designer">
+                    <img src="img/homme-cologne.jpg" alt="Perfume 19">
+                    <h3>Homme Cologne</h3>
+                    <h5>Dior</h5>
+                    <p>450 Ron</p>
+                    <button>Add to Cart</button>
+                </div>
+
+                <div class="product-item" id="homme-sport" data-category="designer">
+                    <img src="img/homme-sport.jpg" alt="Perfume 20">
+                    <h3>Homme Sport</h3>
+                    <h5>Dior</h5>
+                    <p>450 Ron</p>
+                    <button>Add to Cart</button>
+                </div>
+
+                <div class="product-item" id="ofg" data-category="niche">
+                    <img src="img/ofg.webp" alt="Perfume 21">
+                    <h3>Oud for Greatness</h3>
+                    <h5>Initio Parfums</h5>
+                    <p>1350 Ron</p>
+                    <button>Add to Cart</button>
+                </div>
+
+                <div class="product-item" id="side-effect" data-category="niche">
+                    <img src="img/side.webp" alt="Perfume 22">
+                    <h3>Side Effect</h3>
+                    <h5>Initio Parfums</h5>
+                    <p>1175 Ron</p>
+                    <button>Add to Cart</button>
+                </div>
+
+                <div class="product-item" id="paragon" data-category="niche">
+                    <img src="img/paragon.webp" alt="Perfume 23">
+                    <h3>Paragon</h3>
+                    <h5>Initio Parfums</h5>
+                    <p>1175 Ron</p>
+                    <button>Add to Cart</button>
+                </div>
+
+                <div class="product-item" id="baraka" data-category="niche">
+                    <img src="img/baraka.webp" alt="Perfume 24">
+                    <h3>Blessed Baraka</h3>
+                    <h5>Initio Parfums</h5>
+                    <p>1175 Ron</p>
+                    <button>Add to Cart</button>
+                </div>
+
+                <div class="product-item" id="babycat" data-category="niche">
+                    <img src="img/babycat.jpg" alt="Perfume 25">
+                    <h3>Babycat</h3>
+                    <h5>Yves Saint Laurent</h5>
+                    <p>1325 Ron</p>
+                    <button>Add to Cart</button>
+                </div>
+
+                <div class="product-item" id="y-edp" data-category="designer">
+                    <img src="img/y.webp" alt="Perfume 26">
+                    <h3>Y - Eau de Parfum</h3>
+                    <h5>Yves Saint Laurent</h5>
+                    <p>450 Ron</p>
+                    <button>Add to Cart</button>
+                </div>
+
+                <div class="product-item" id="y-parfum" data-category="designer">
+                    <img src="img/y-parfum.webp" alt="Perfume 27">
+                    <h3>Y - Le Parfum</h3>
+                    <h5>Yves Saint Laurent</h5>
+                    <p>550 Ron</p>
+                    <button>Add to Cart</button>
+                </div>
+
+                <div class="product-item" id="lndl" data-category="designer">
+                    <img src="img/lndl.webp" alt="Perfume 28">
+                    <h3>La Nuit de L'homme</h3>
+                    <h5>Yves Saint Laurent</h5>
+                    <p>500 Ron</p>
+                    <button>Add to Cart</button>
+                </div>
+
+                <div class="product-item" id="ofg-candle" data-category="candles">
+                    <img src="img/ofg-candle.jpg" alt="Candle 1">
+                    <h3>Oud for Greatness</h3>
+                    <h5>Initio Parfums</h5>
+                    <p>450 Ron</p>
+                    <button>Add to Cart</button>
+                </div>
+
+                <div class="product-item" id="lime-basil" data-category="candles">
+                    <img src="img/lime-basil.webp" alt="Candle 2">
+                    <h3>Lime Basil & Mandarin</h3>
+                    <h5>Jo Malone</h5>
+                    <p>300 Ron</p>
+                    <button>Add to Cart</button>
+                </div>
+
+                <div class="product-item" id="myrrh" data-category="candles">
+                    <img src="img/myrrh.webp" alt="Candle 3">
+                    <h3>Myrrh & Tonka</h3>
+                    <h5>Jo Malone</h5>
+                    <p>300 Ron</p>
+                    <button>Add to Cart</button>
+                </div>
+
+                <div class="product-item" id="english-pear" data-category="candles">
+                    <img src="img/english_pear.webp" alt="Candle 4">
+                    <h3>English Pear & Fressia</h3>
+                    <h5>Jo Malone</h5>
+                    <p>300 Ron</p>
+                    <button>Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <script src="js/script.js"></script>
+    <script src="js/shop.js?v=1.0"></script>
+    <script src="js/cookie.js"></script>
+</body>
+</html>
